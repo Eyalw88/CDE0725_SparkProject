@@ -1,0 +1,1 @@
+This project implements a complete end-to-end data pipeline using PySpark Structured Streaming, Apache Kafka, and S3 (MinIO). It simulates real-time car sensor data, enriches it with metadata, detects mechanical anomalies, and provides rolling window analytics.
